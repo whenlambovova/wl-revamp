@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#F7F2E8"/>
+  <g fill="#9E5E2C" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="500" letter-spacing="-1.4">
+    <text x="7" y="41">W</text>
+    <text x="33" y="41">L</text>
+  </g>
+  <path d="M33 47h24" stroke="#9E5E2C" stroke-width="1.6"/>
+  <circle cx="56.4" cy="47" r="2.2" fill="#17140F"/>
+</svg>

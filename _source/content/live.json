@@ -1,0 +1,111 @@
+{
+ "live_at": 1798516609231,
+ "tickers": {
+  "bitcoin": {
+   "usd": 49105,
+   "usd_24h_change": 1.1170403433620872
+  },
+  "ethereum": {
+   "usd": 1582.16,
+   "usd_24h_change": 1.1534310791086102
+  },
+  "binancecoin": {
+   "usd": 463.41,
+   "usd_24h_change": 0.6207383877555708
+  },
+  "solana": {
+   "usd": 60.21,
+   "usd_24h_change": 1.4063212016495452
+  },
+  "ripple": {
+   "usd": 0.771731,
+   "usd_24h_change": -1.3214986593410007
+  },
+  "dogecoin": {
+   "usd": 0.04769377,
+   "usd_24h_change": -0.06365822867050117
+  },
+  "pax-gold": {
+   "usd": 3591.23,
+   "usd_24h_change": 0.6649802794001005
+  },
+  "cardano": {
+   "usd": 0.125292,
+   "usd_24h_change": 1.507518495544973
+  },
+  "avalanche-2": {
+   "usd": 5.67,
+   "usd_24h_change": 0.29835781996226235
+  },
+  "chainlink": {
+   "usd": 7.71,
+   "usd_24h_change": 0.818278252676196
+  },
+  "polkadot": {
+   "usd": 0.524771,
+   "usd_24h_change": -0.8703491831330137
+  }
+ },
+ "vang": {
+  "at": 1798515004000,
+  "sjc": {
+   "buy": 130100000,
+   "sell": 134400000,
+   "change": null
+  },
+  "nhan": {
+   "buy": 130100000,
+   "sell": 134100000,
+   "change": null
+  },
+  "doji": {
+   "buy": 130400000,
+   "sell": 134400000,
+   "change": null
+  },
+  "phuquy": {
+   "buy": 130000000,
+   "sell": 134400000,
+   "change": null
+  }
+ },
+ "macro": {
+  "dxy": {
+   "price": 106.46,
+   "changePct": 0.05638954253820616
+  },
+  "us10y": {
+   "price": 5.036,
+   "changePct": 0.15911142133134243
+  },
+  "wti": {
+   "price": 80.79,
+   "changePct": 1.1265497774783866
+  },
+  "brent": {
+   "price": 88.95,
+   "changePct": -1.3311164787217724
+  }
+ },
+ "fx": 25973.518106,
+ "xau": {
+  "currency": "USD",
+  "currencySymbol": "$",
+  "exchangeRate": 1,
+  "name": "Gold",
+  "price": 3613.889893,
+  "symbol": "XAU",
+  "updatedAt": "2026-12-29T03:56:23Z",
+  "updatedAtReadable": "a few seconds ago"
+ },
+ "xag": {
+  "currency": "USD",
+  "currencySymbol": "$",
+  "exchangeRate": 1,
+  "name": "Silver",
+  "price": 42.416,
+  "symbol": "XAG",
+  "updatedAt": "2026-12-29T03:56:22Z",
+  "updatedAtReadable": "a few seconds ago"
+ }
+}
