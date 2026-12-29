@@ -36,8 +36,10 @@
 
   /* ---------- dải giá: nhân đôi để chạy liền mạch trên điện thoại ---------- */
   var move = document.querySelector(".ticker-move");
+  var track = document.querySelector(".ticker-track");
   var narrow = window.matchMedia && window.matchMedia("(max-width: 820px)").matches;
-  if (move && narrow && move.children.length && !move.dataset.cloned) {
+  var overflows = track ? track.scrollWidth > track.clientWidth + 4 : false;
+  if (move && narrow && overflows && move.children.length && !move.dataset.cloned) {
     move.innerHTML = move.innerHTML + move.innerHTML;
     move.dataset.cloned = "1";
   }
