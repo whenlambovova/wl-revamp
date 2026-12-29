@@ -34,16 +34,6 @@
     onScroll();
   }
 
-  /* ---------- dải giá: nhân đôi để chạy liền mạch trên điện thoại ---------- */
-  var move = document.querySelector(".ticker-move");
-  var track = document.querySelector(".ticker-track");
-  var narrow = window.matchMedia && window.matchMedia("(max-width: 820px)").matches;
-  var overflows = track ? track.scrollWidth > track.clientWidth + 4 : false;
-  if (move && narrow && overflows && move.children.length && !move.dataset.cloned) {
-    move.innerHTML = move.innerHTML + move.innerHTML;
-    move.dataset.cloned = "1";
-  }
-
   /* ---------- làm mới giá: cùng nguồn CoinGecko mà web hiện tại dùng ---------- */
   var IDS = ["bitcoin", "ethereum", "binancecoin", "solana"];
   var LABEL = { bitcoin: "BTC", ethereum: "ETH", binancecoin: "BNB", solana: "SOL" };
