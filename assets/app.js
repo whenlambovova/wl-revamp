@@ -36,7 +36,8 @@
 
   /* ---------- dải giá: nhân đôi để chạy liền mạch trên điện thoại ---------- */
   var move = document.querySelector(".ticker-move");
-  if (move && move.children.length && !move.dataset.cloned) {
+  var narrow = window.matchMedia && window.matchMedia("(max-width: 820px)").matches;
+  if (move && narrow && move.children.length && !move.dataset.cloned) {
     move.innerHTML = move.innerHTML + move.innerHTML;
     move.dataset.cloned = "1";
   }
@@ -68,6 +69,8 @@
       var tks = document.querySelectorAll('[data-tk="' + LABEL[id] + '"]');
       for (var k = 0; k < tks.length; k++) tks[k].textContent = fmtUsd(row.usd);
     });
+    var tstamp = document.getElementById("ticker-stamp");
+    if (tstamp) tstamp.textContent = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
     var stamp = document.getElementById("px-stamp");
     if (stamp) {
       var d = new Date();
