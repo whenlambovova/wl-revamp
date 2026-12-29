@@ -373,6 +373,8 @@ table.price .sub { display: block; font-size: 11.5px; color: var(--muted); }
   .prevnext { grid-template-columns: 1fr; }
   .prevnext .next { text-align: left; }
   .foot-base { flex-direction: column; gap: 8px; }
+  .masthead-top .edition { display: none; }
+  .masthead-top { justify-content: flex-start; font-size: 10.5px; letter-spacing: .12em; }
   .article-head { text-align: left; }
   .article-head .meta { justify-content: flex-start; }
 }
